@@ -2,6 +2,8 @@
 
 Repositorio con mis certificados obtenidos en [Platzi](https://platzi.com).
 
+Perfil publico: [platzi.com/p/sanchezdilan413](https://platzi.com/p/sanchezdilan413/)
+
 | Certificado | Categoría | Fecha | Diploma |
 |---|---|---|---|
 | Curso de Introducción al Desarrollo Backend | `backend` | 2026-05-05 | [PDF](backend/diploma-backend.pdf) |
